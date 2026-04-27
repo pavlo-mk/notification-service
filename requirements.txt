@@ -1,4 +1,4 @@
-confluent-kafka==2.4.0
+confluent-kafka==2.14.0
 sendgrid==6.11.0
 pydantic-settings==2.3.4
 pydantic[email]
